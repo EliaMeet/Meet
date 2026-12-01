@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101426">
+  <meta name="description" content="Elia Meet — جلسه آنلاین رایگان و ساده">
+  <title>Elia Meet | جلسه آنلاین</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Elia Meet home"><span class="brand-icon">E</span><span>Elia <b>Meet</b></span></a>
+    <span class="top-note"><span class="dot"></span> جلسه آنلاین، ساده و آزاد</span>
+  </header>
+
+  <main>
+    <section id="homeView" class="home-view">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="spark">✦</span> ارتباط بدون پیچیدگی</div>
+        <h1>فقط وصل شو.<br><span>با هم صحبت کنید.</span></h1>
+        <p class="lead">اتاق بساز، لینک را برای دوستانت بفرست و گفت‌وگو را شروع کنید. بدون ساخت حساب کاربری.</p>
+        <div class="features"><span>● بدون ثبت‌نام</span><span>● اتاق با لینک</span><span>● صوت و تصویر</span></div>
+      </div>
+
+      <div class="meeting-card">
+        <div class="card-head"><div class="card-symbol">↗</div><div><h2>شروع یک جلسه</h2><p>نامت را وارد کن و به جلسه بپیوند.</p></div></div>
+        <label for="displayName">نام شما</label>
+        <input id="displayName" type="text" maxlength="40" placeholder="مثلاً ایلیا" autocomplete="nickname">
+        <div class="divider"><span>جلسه جدید</span></div>
+        <button id="createBtn" class="primary"><span>＋</span> ساخت جلسه جدید</button>
+        <div class="divider"><span>یا پیوستن به جلسه</span></div>
+        <label for="roomName">نام اتاق یا لینک جلسه</label>
+        <input id="roomName" type="text" maxlength="100" placeholder="نام اتاق یا لینک را وارد کن">
+        <button id="joinBtn" class="secondary">ورود به جلسه <span>←</span></button>
+        <p class="privacy-note">برای ورود، نام اتاق را از برگزارکننده بگیر.</p>
+      </div>
+    </section>
+
+
+    <section id="meetingView" class="meeting-view hidden">
+      <div class="meeting-header">
+        <div><div class="eyebrow">اتاق جلسه</div><h2 id="meetingTitle">Meeting room</h2></div>
+        <div class="meeting-actions"><button id="copyLinkBtn" class="copy-btn">کپی لینک دعوت</button><button id="leaveBtn" class="leave-btn">خروج از جلسه</button></div>
+      </div>
+      <div class="meeting-frame-wrap"><iframe id="meetingFrame" title="Elia Meet video meeting" allow="camera; microphone; fullscreen; display-capture; autoplay; clipboard-write" referrerpolicy="no-referrer"></iframe></div>
+      <p class="meeting-footnote">جلسه با سرویس عمومی Jitsi Meet برقرار می‌شود. در صورت درخواست مرورگر، اجازه دوربین و میکروفون را بده.</p>
+    </section>
+  </main>
+
+  <footer><span>Elia Meet</span><span>ارتباط، ساده‌تر از همیشه.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
